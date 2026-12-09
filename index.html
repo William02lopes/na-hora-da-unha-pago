@@ -40,6 +40,18 @@ small{color:var(--mu)}
 .msg{background:#dcf8c6;border-radius:12px 12px 4px 12px;padding:10px 12px;margin:8px 0 8px 28px;font-size:14px;color:#111}
 .msg .tm{float:right;font-size:11px;color:#667781;margin:6px 0 0 8px}
 .msg .tm b{color:#53bdeb}
+.emailbox{max-width:420px;margin:18px auto 0;text-align:left}
+.emailbox label{display:block;font-size:13px;font-weight:700;color:var(--tx);margin-bottom:6px}
+.emailbox input{width:100%;padding:14px;border:1px solid var(--bd);border-radius:14px;font:16px/1.4 system-ui,sans-serif;background:#fff;color:var(--tx)}
+.emailbox small{display:block;margin-top:6px;font-size:12px}
+.steps{display:grid;gap:10px;margin-top:16px;text-align:left}
+.step{background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:14px}
+.step b{color:var(--pk)}
+.faq{margin-top:28px;text-align:left}
+.faq h2{text-align:center}
+.faq details{background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:14px 16px;margin:10px 0}
+.faq summary{font-weight:700;cursor:pointer;color:var(--tx)}
+.faq details p{margin:8px 0 0;font-size:15px}
 </style><!-- Meta Pixel Code -->
 <script>
 !function(f,b,e,v,n,t,s)
@@ -62,12 +74,26 @@ src="https://www.facebook.com/tr?id=2435623086976392&ev=PageView&noscript=1"
 <span class="badge">💅 Para manicures e nail designers</span>
 <h1>Sua agenda cheia,<br>sem bagunça no WhatsApp</h1>
 <p>O <strong>Na Hora da Unha</strong> é o app para suas clientes agendarem sozinhas o dia e o horário — e para você organizar serviços, preços e atendimentos em um só lugar.</p>
+<div class="emailbox">
+<label for="email">Seu e-mail — use o mesmo e-mail para pagar e para entrar no painel</label>
+<input id="email" type="email" name="email" placeholder="seu@email.com" autocomplete="email">
+<small>É com esse e-mail que seu acesso é liberado depois do pagamento.</small>
+</div>
 <a class="btn" href="https://pay.cakto.com.br/n6py9h3_904848">Assinar agora — R$ 59,90/mês</a>
-<a class="login-link" href="painel.html">Já tenho conta — Entrar no painel</a>
 
 <div style="margin:24px auto 8px;max-width:360px">
 <a href="https://pay.cakto.com.br/n6py9h3_904848"><img src="vsl-v3-dor.webp" alt="Chega de embolação no WhatsApp!" style="width:100%;border-radius:18px;border:1px solid var(--bd);display:block"></a>
 <p style="font-size:13px;margin-top:8px">Chega de embolação no WhatsApp — assine por R$ 59,90/mês, acesso liberado após o pagamento.</p>
+</div>
+
+<div style="margin-top:28px;text-align:left">
+<h2 style="text-align:center">Depois de pagar, é assim:</h2>
+<div class="steps">
+<div class="step"><b>1. Pague</b> — Pix ou cartão, no checkout seguro da Cakto.</div>
+<div class="step"><b>2. Crie sua conta com o mesmo e-mail</b> — é esse e-mail que libera o seu acesso.</div>
+<div class="step"><b>3. Comece a usar</b> — cadastre seus serviços e compartilhe seu link de agendamento com as clientes.</div>
+</div>
+<p style="text-align:center"><small>Sem período grátis: o acesso é liberado após a confirmação do pagamento. Cancele quando quiser.</small></p>
 </div>
 
 <div class="cards">
@@ -78,7 +104,7 @@ src="https://www.facebook.com/tr?id=2435623086976392&ev=PageView&noscript=1"
 </div>
 
 <h2>Como funciona</h2>
-<p><strong>1.</strong> Assine e crie sua conta &nbsp;·&nbsp; <strong>2.</strong> Cadastre seus serviços e preços &nbsp;·&nbsp; <strong>3.</strong> Compartilhe seu link de agendamento com as clientes</p>
+<p><strong>1.</strong> Assine por R$ 59,90/mês &nbsp;·&nbsp; <strong>2.</strong> Cadastre seus serviços e preços &nbsp;·&nbsp; <strong>3.</strong> Suas clientes agendam sozinhas pelo seu link, sem mandar mensagem no WhatsApp</p>
 
 <div class="price">
 <b>R$ 59,90/mês</b>
@@ -93,7 +119,41 @@ src="https://www.facebook.com/tr?id=2435623086976392&ev=PageView&noscript=1"
 <img src="shot-dashboard.jpg" alt="Painel do sistema"><img src="shot-agenda.jpg" alt="Agenda"><img src="shot-clientes.jpg" alt="Clientes"><img src="shot-financeiro.jpg" alt="Financeiro"><img src="shot-servicos.jpg" alt="Serviços"><img src="shot-editar-servico.jpg" alt="Editar serviço"><img src="shot-agendar.jpg" alt="Agendamento da cliente"><img src="shot-data.jpg" alt="Escolher data"><img src="shot-horarios.jpg" alt="Escolher horário">
 </div></div>
 
-<p style="margin-top:28px"><small>Na Hora da Unha — feito para profissionais da beleza.</small></p>
+<div class="faq">
+<h2>Dúvidas frequentes</h2>
+<details>
+<summary>O que acontece depois do pagamento?</summary>
+<p>Assim que o pagamento é confirmado, crie sua conta no painel com o mesmo e-mail usado no pagamento. Seu acesso é liberado automaticamente e você já pode cadastrar seus serviços e compartilhar seu link de agendamento.</p>
+</details>
+<details>
+<summary>Preciso usar o mesmo e-mail para pagar e para entrar?</summary>
+<p>Sim. O acesso é liberado para o e-mail do pagamento. Se você criar a conta com outro e-mail, o acesso não será liberado.</p>
+</details>
+<details>
+<summary>Tem período grátis?</summary>
+<p>Não. Nesta versão o acesso é liberado após a confirmação do pagamento de R$ 59,90/mês, sem período de teste.</p>
+</details>
+<details>
+<summary>Posso cancelar quando quiser?</summary>
+<p>Sim, cancele quando quiser, sem multa. O acesso continua até o fim do período já pago.</p>
+</details>
+</div>
+
+<p style="margin-top:28px"><small><a href="painel.html">Já tenho conta — Entrar no painel</a></small></p>
+<p><small>Na Hora da Unha — feito para profissionais da beleza.</small></p>
 </main>
 <div class="sticky-cta"><a href="https://pay.cakto.com.br/n6py9h3_904848">Assinar agora — R$ 59,90/mês</a></div>
+<script>
+(function(){
+  var input=document.getElementById('email');
+  function apply(){
+    var e=(input.value||'').trim();
+    document.querySelectorAll('a[href*="pay.cakto.com.br"]').forEach(function(a){
+      var base=a.getAttribute('href').split('?')[0];
+      a.setAttribute('href', e ? base+'?email='+encodeURIComponent(e) : base);
+    });
+  }
+  input.addEventListener('input',apply);
+})();
+</script>
 </body></html>

@@ -23,6 +23,12 @@ body{padding-bottom:76px}
 .card b{display:block;font-size:17px;margin-bottom:4px}
 .price{background:var(--card);border:1px solid var(--bd);border-radius:16px;padding:20px;margin-top:20px}
 .price b{font-size:32px;color:var(--pk)}
+.marquee{overflow:hidden;margin:28px -16px 0;padding:4px 0;-webkit-mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
+.marquee-track{display:flex;gap:12px;width:max-content;animation:marquee 45s linear infinite}
+.marquee:hover .marquee-track{animation-play-state:paused}
+.marquee-track img{width:170px;height:auto;border-radius:14px;border:1px solid var(--bd);display:block;flex-shrink:0}
+@keyframes marquee{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion: reduce){.marquee-track{animation:none;overflow-x:auto}}
 small{color:var(--mu)}
 
 .depo{margin-top:28px;text-align:left}
@@ -80,6 +86,12 @@ src="https://www.facebook.com/tr?id=2435623086976392&ev=PageView&noscript=1"
 <a class="btn" href="https://pay.cakto.com.br/n6py9h3_904848">Assinar agora — R$ 59,90/mês</a>
 <p><small>Sem período grátis: o acesso é liberado após a confirmação do pagamento.</small></p>
 </div>
+
+<h2>Veja o sistema por dentro</h2>
+<div class="marquee"><div class="marquee-track">
+<img src="shot-dashboard.jpg" alt="Painel do sistema"><img src="shot-agenda.jpg" alt="Agenda"><img src="shot-clientes.jpg" alt="Clientes"><img src="shot-financeiro.jpg" alt="Financeiro"><img src="shot-servicos.jpg" alt="Serviços"><img src="shot-editar-servico.jpg" alt="Editar serviço"><img src="shot-agendar.jpg" alt="Agendamento da cliente"><img src="shot-data.jpg" alt="Escolher data"><img src="shot-horarios.jpg" alt="Escolher horário">
+<img src="shot-dashboard.jpg" alt="Painel do sistema"><img src="shot-agenda.jpg" alt="Agenda"><img src="shot-clientes.jpg" alt="Clientes"><img src="shot-financeiro.jpg" alt="Financeiro"><img src="shot-servicos.jpg" alt="Serviços"><img src="shot-editar-servico.jpg" alt="Editar serviço"><img src="shot-agendar.jpg" alt="Agendamento da cliente"><img src="shot-data.jpg" alt="Escolher data"><img src="shot-horarios.jpg" alt="Escolher horário">
+</div></div>
 
 <p style="margin-top:28px"><small>Na Hora da Unha — feito para profissionais da beleza.</small></p>
 </main>
